@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 17:23+0000\n"
-"PO-Revision-Date: 2027-01-02 19:26+0000\n"
+"PO-Revision-Date: 2027-01-02 19:44+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/hypha/hypha-core/"
 "sv/>\n"
@@ -7021,9 +7021,9 @@ msgid ""
 "No user can update approvers without project form approval, except lead "
 "(lead can add project form approvals)"
 msgstr ""
-"Endast den huvudansvariga kan ändra vilka som ska godkänna utan att "
-"projektformuläret har godkänts. Den huvudansvariga kan lägga till "
-"godkännanden för projektformuläret."
+"Ingen kan ändra vilka som ska godkänna projektformuläret innan "
+"godkännandeposter har skapats, utom den huvudansvariga som kan lägga till "
+"sådana poster"
 
 #: hypha/apply/projects/permissions.py:153
 msgid ""
@@ -7047,7 +7047,9 @@ msgstr ""
 
 #: hypha/apply/projects/permissions.py:186
 msgid "No user can assign approvers with paf_approvals"
-msgstr "Ingen användare kan tilldela godkännare med paf_approvals"
+msgstr ""
+"Ingen kan tilldela godkännare eftersom inga godkännandeposter finns för "
+"projektformuläret"
 
 #: hypha/apply/projects/permissions.py:197
 #: hypha/apply/projects/permissions.py:210
@@ -7059,7 +7061,9 @@ msgstr ""
 
 #: hypha/apply/projects/permissions.py:224
 msgid "No user can assign approvers with project form approvals"
-msgstr "Ingen användare kan tilldela godkännare med formulärgodkännanden"
+msgstr ""
+"Ingen kan tilldela godkännare eftersom inga godkännandeposter finns för "
+"projektformuläret"
 
 #: hypha/apply/projects/permissions.py:232
 msgid "User already assigned"
