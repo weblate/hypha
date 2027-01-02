@@ -8,9 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 17:23+0000\n"
-"PO-Revision-Date: 2027-01-02 11:44+0000\n"
-"Last-Translator: Daniel Nylander "
-"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2027-01-02 18:47+0000\n"
+"Last-Translator: Daniel Nylander <yeagersthlm@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/hypha/hypha-core/"
 "sv/>\n"
 "Language: sv\n"
@@ -87,12 +86,12 @@ msgstr "Skapade projekt med ursprunglig status ”{status}”"
 #: hypha/apply/activity/adapters/activity_feed.py:53
 #, python-brace-format
 msgid "Created SOW for project \"{related.project}\""
-msgstr "Skapade en SOW för projektet ”{related.project}”"
+msgstr "Skapade en arbetsbeskrivning (SOW) för projektet ”{related.project}”"
 
 #: hypha/apply/activity/adapters/activity_feed.py:54
 #, python-brace-format
 msgid "Edited SOW for project \"{related.project}\""
-msgstr "Redigerade en SOW för projektet ”{related.project}”"
+msgstr "Redigerade en arbetsbeskrivning (SOW) för projektet ”{related.project}”"
 
 #: hypha/apply/activity/adapters/activity_feed.py:55
 #, python-brace-format
@@ -131,7 +130,7 @@ msgstr "Begärde godkännande"
 #: hypha/apply/projects/templates/application_projects/paf_export.html:22
 #: hypha/apply/projects/utils.py:90
 msgid "Approved"
-msgstr "Godkände"
+msgstr "Godkänd"
 
 #: hypha/apply/activity/adapters/activity_feed.py:68
 msgid "requested changes for acceptance"
@@ -1706,8 +1705,8 @@ msgid ""
 msgstr ""
 "Du kan spara ett utkast till ditt förslag medan du arbetar med det. När du "
 "tycker att det är klart för granskning klickar du på ”Skicka” så vet vi att "
-"vi kan granska det. Vi återkommer med återkoppling på ditt förslag så snart "
-"som möjligt."
+"vi kan granska det. Vi ger dig återkoppling på ditt förslag så snart som "
+"möjligt."
 
 #: hypha/apply/activity/templates/messages/email/invoice_approved.html:6
 #, python-format
@@ -2276,12 +2275,12 @@ msgstr "Administration"
 #: hypha/apply/dashboard/templates/dashboard/contracting_dashboard.html:30
 #: hypha/apply/dashboard/templates/dashboard/finance_dashboard.html:93
 msgid "PAFs for review"
-msgstr "PAF för granskning"
+msgstr "Projektformulär för granskning"
 
 #: hypha/apply/dashboard/templates/dashboard/contracting_dashboard.html:37
 #: hypha/apply/dashboard/templates/dashboard/finance_dashboard.html:99
 msgid "You don't have any PAFs for review right now"
-msgstr "Du har inga PAF att granska just nu"
+msgstr "Du har inga projektformulär att granska just nu"
 
 #: hypha/apply/dashboard/templates/dashboard/finance_dashboard.html:27
 #: hypha/apply/funds/models/co_applicants.py:17
@@ -2658,11 +2657,11 @@ msgstr "utkast"
 
 #: hypha/apply/determinations/models.py:122 hypha/apply/review/models.py:205
 msgid "creation time"
-msgstr "skapad tidpunkt"
+msgstr "Tidpunkt för skapande"
 
 #: hypha/apply/determinations/models.py:124 hypha/apply/review/models.py:207
 msgid "update time"
-msgstr "uppdaterad tidpunkt"
+msgstr "Tidpunkt för uppdatering"
 
 #: hypha/apply/determinations/models.py:126
 msgid "send message to applicant"
@@ -2967,7 +2966,7 @@ msgstr "Förseglade ansökningsomgångar"
 #: hypha/apply/funds/tables.py:540 hypha/apply/projects/filters.py:39
 #: hypha/apply/projects/filters.py:55
 msgid "Funds"
-msgstr "Medel"
+msgstr "Fonder"
 
 #: hypha/apply/funds/admin.py:112
 msgid "Request For Partners"
@@ -3272,7 +3271,7 @@ msgid ""
 "= read-only contracting access."
 msgstr ""
 "Använd samma åtkomstnivå för dessa avsnitt. Exempel: rollen Visa + Avtal = "
-"skrivskyddad åtkomst till avtalsavsnittet."
+"läsbehörighet för avtalsavsnittet."
 
 #: hypha/apply/funds/forms.py:480
 msgid "The submission owner can not be invited as a co-applicant."
@@ -3325,11 +3324,11 @@ msgstr "Laboratorium"
 
 #: hypha/apply/funds/models/application_revisions.py:31
 msgid "application revision"
-msgstr "ansökningsrevision"
+msgstr "ansökningsversion"
 
 #: hypha/apply/funds/models/application_revisions.py:32
 msgid "application revisions"
-msgstr "ansökningsrevisioner"
+msgstr "ansökningsversioner"
 
 #: hypha/apply/funds/models/applications.py:173
 #: hypha/apply/funds/models/applications.py:717
@@ -3390,7 +3389,7 @@ msgstr "visa sista ansökningsdag"
 
 #: hypha/apply/funds/models/applications.py:220
 msgid "Should the deadline date be visible for users."
-msgstr "Ska sista ansökningsdatumet visas för användarna?"
+msgstr "Ska sista ansökningsdagen visas för användarna?"
 
 #: hypha/apply/funds/models/applications.py:228
 msgid "application base"
@@ -3588,7 +3587,7 @@ msgstr "Accepterad"
 
 #: hypha/apply/funds/models/co_applicants.py:24
 msgid "Rejected"
-msgstr "Nekad"
+msgstr "Avvisad"
 
 #: hypha/apply/funds/models/co_applicants.py:25
 #: hypha/apply/funds/templates/funds/includes/reminders_block.html:14
@@ -3872,7 +3871,8 @@ msgstr "Ansökningar som granskaren är tilldelad"
 
 #: hypha/apply/funds/models/reviewer_role.py:86
 msgid "Use the above configured variables to filter out submissions"
-msgstr "Använd de angivna variablerna för att filtrera ansökningar"
+msgstr ""
+"Använd de angivna villkoren för att begränsa vilka ansökningar som visas"
 
 #: hypha/apply/funds/models/screening.py:11
 msgid "yes/no"
@@ -4101,7 +4101,7 @@ msgstr "Den som bjöd in den medsökande kan radera denne"
 
 #: hypha/apply/funds/permissions.py:308
 msgid "Submission owner can delete the co-applicant"
-msgstr "Ansökans ägare kan radera den medsökande"
+msgstr "Den som äger ansökan kan ta bort den medsökande"
 
 #: hypha/apply/funds/permissions.py:310
 msgid "Staff can delete any co-applicant of any submission"
@@ -4336,7 +4336,7 @@ msgstr "Förhandsgranskar"
 #: hypha/apply/funds/templates/funds/applicationrevision_list.html:3
 #, python-format
 msgid "Revisions for %(title)s"
-msgstr "Revisioner av %(title)s"
+msgstr "Versioner av %(title)s"
 
 #: hypha/apply/funds/templates/funds/applicationrevision_list.html:8
 #, python-format
@@ -4349,7 +4349,7 @@ msgstr "Lista över alla ändringar i den här ansökan"
 
 #: hypha/apply/funds/templates/funds/applicationrevision_list.html:19
 msgid "Application revisions"
-msgstr "Ansökningsrevisioner"
+msgstr "Ansökningsversioner"
 
 #: hypha/apply/funds/templates/funds/applicationrevision_list.html:40
 #: hypha/apply/funds/templates/funds/revisions_compare.html:109
@@ -4639,7 +4639,7 @@ msgstr "Fler åtgärder"
 #: hypha/apply/funds/templates/funds/includes/admin_primary_actions.html:106
 #: hypha/apply/funds/templates/funds/revisions_compare.html:88
 msgid "Revisions"
-msgstr "Revisioner"
+msgstr "Versioner"
 
 #: hypha/apply/funds/templates/funds/includes/admin_primary_actions.html:127
 #: hypha/apply/funds/views/reminders.py:69
@@ -4768,7 +4768,7 @@ msgstr "Sökt finansiering"
 #: hypha/apply/funds/templates/funds/revisions_compare.html:62
 #: hypha/apply/funds/templates/funds/revisions_compare.html:63
 msgid "Project Duration"
-msgstr "Projektets längd"
+msgstr "Projektets varaktighet"
 
 #: hypha/apply/funds/templates/funds/includes/rendered_answers.html:26
 #: hypha/apply/funds/templates/funds/revisions_compare.html:47
@@ -5085,7 +5085,7 @@ msgstr "Typ:"
 
 #: hypha/apply/funds/templates/funds/reviewer_leaderboard.html:10
 msgid "Reviewer leaderboard"
-msgstr "Granskarstatistik"
+msgstr "Topplista för granskare"
 
 #: hypha/apply/funds/templates/funds/reviewer_leaderboard.html:11
 #: hypha/apply/funds/templates/funds/reviewer_leaderboard_detail.html:11
@@ -5108,11 +5108,11 @@ msgstr "Jämför"
 
 #: hypha/apply/funds/templates/funds/revisions_compare.html:8
 msgid "View all revisions"
-msgstr "Visa alla revisioner"
+msgstr "Visa alla versioner"
 
 #: hypha/apply/funds/templates/funds/revisions_compare.html:9
 msgid "Revision detail"
-msgstr "Revisionsinformation"
+msgstr "Versionsinformation"
 
 #: hypha/apply/funds/templates/funds/revisions_compare.html:10
 #, python-format
@@ -5759,7 +5759,7 @@ msgstr "Senast uppdaterade"
 
 #: hypha/apply/funds/views/all.py:253
 msgid "Least Recently Updated"
-msgstr "Äldst uppdaterade"
+msgstr "Längst sedan uppdaterade"
 
 #: hypha/apply/funds/views/all.py:254
 msgid "Best Match"
@@ -5872,7 +5872,7 @@ msgstr "Bekräfta"
 
 #: hypha/apply/funds/views/submission_edit.py:561
 msgid "Submission Lead updated."
-msgstr "Ansökans huvudansvariga har uppdaterats."
+msgstr "Huvudansvarig för ansökan har ändrats."
 
 #: hypha/apply/funds/views/submission_edit.py:760
 msgid "Tags updated successfully."
@@ -6435,7 +6435,7 @@ msgstr ""
 
 #: hypha/apply/projects/forms/project.py:101
 msgid "Select project lead"
-msgstr "Välj projektansvarig"
+msgstr "Välj huvudansvarig för projektet"
 
 #: hypha/apply/projects/forms/project.py:106
 msgid "Initial project status"
@@ -6447,7 +6447,7 @@ msgstr "Projektets slutdatum"
 
 #: hypha/apply/projects/forms/project.py:132
 msgid "Project lead is a required field"
-msgstr "Projektansvarig måste anges"
+msgstr "Huvudansvarig för projektet måste anges"
 
 #: hypha/apply/projects/forms/project.py:234
 msgid "Project form status"
@@ -6831,8 +6831,8 @@ msgid ""
 "Set up a cron job to run `notify_report_due.py`. The script will use these "
 "reminder settings."
 msgstr ""
-"Konfigurera ett cron-jobb som kör notify_report_due.py. Skriptet använder de "
-"här påminnelseinställningarna."
+"Konfigurera ett cron-jobb som kör `notify_report_due.py`. Skriptet använder "
+"de här påminnelseinställningarna."
 
 #: hypha/apply/projects/models/project.py:681
 #: hypha/apply/projects/templates/application_projects/modals/send_for_approval.html:35
@@ -7022,9 +7022,9 @@ msgid ""
 "No user can update approvers without project form approval, except lead "
 "(lead can add project form approvals)"
 msgstr ""
-"Ingen användare utom den huvudansvariga kan uppdatera godkännare utan "
-"godkännande av projektformuläret. Den huvudansvariga kan lägga till "
-"godkännanden av projektformuläret."
+"Endast den huvudansvariga kan ändra vilka som ska godkänna utan att "
+"projektformuläret har godkänts. Den huvudansvariga kan lägga till "
+"godkännanden för projektformuläret."
 
 #: hypha/apply/projects/permissions.py:153
 msgid ""
@@ -7068,7 +7068,7 @@ msgstr "Användaren är redan tilldelad"
 
 #: hypha/apply/projects/permissions.py:264
 msgid "No project form approvals exists"
-msgstr "Det finns inga formulärgodkännanden"
+msgstr "Det finns inga godkännanden av projektformuläret"
 
 #: hypha/apply/projects/permissions.py:267
 msgid "Incorrect project status to approve project form"
@@ -8048,7 +8048,7 @@ msgstr "Godkännanden"
 #: hypha/apply/projects/templates/application_projects/paf_export.html:32
 #: hypha/apply/projects/templates/application_projects/project_approval_detail.html:69
 msgid "Submission lead"
-msgstr "Ansökans huvudansvariga"
+msgstr "Huvudansvarig för ansökan"
 
 #: hypha/apply/projects/templates/application_projects/paf_export.html:34
 #: hypha/apply/projects/templates/application_projects/project_approval_detail.html:72
@@ -8160,7 +8160,7 @@ msgstr "kopiera avtalsnummer"
 #: hypha/apply/projects/templates/application_projects/partials/project_lead.html:10
 #: hypha/apply/projects/templates/application_projects/partials/project_lead.html:14
 msgid "Project lead"
-msgstr "Projektansvarig"
+msgstr "Huvudansvarig för projektet"
 
 #: hypha/apply/projects/templates/application_projects/partials/project_title.html:14
 msgid "edit title"
@@ -8385,7 +8385,7 @@ msgstr "Väntar på godkännande från övriga godkännargrupper"
 
 #: hypha/apply/projects/templatetags/project_tags.py:225
 msgid "Awaiting project from assigned approvers"
-msgstr "Väntar på projektet från de tilldelade godkännarna"
+msgstr "Väntar på de tilldelade godkännarnas besked om projektet"
 
 #: hypha/apply/projects/templatetags/project_tags.py:232
 #, python-brace-format
@@ -8551,7 +8551,7 @@ msgstr "Ej tilldelad"
 
 #: hypha/apply/projects/views/project.py:106
 msgid "Lead has been updated."
-msgstr "Huvudansvarig har uppdaterats."
+msgstr "Huvudansvarig har ändrats."
 
 #: hypha/apply/projects/views/project.py:152
 msgid "Title has been updated"
@@ -8877,7 +8877,7 @@ msgstr "Textfält (flera rader)"
 
 #: hypha/apply/stream_forms/blocks.py:213
 msgid "Number field"
-msgstr "Nummerfält"
+msgstr "Numeriskt fält"
 
 #: hypha/apply/stream_forms/blocks.py:226
 msgid "Checkbox field"
@@ -9095,7 +9095,7 @@ msgstr "Projektformulär kräver ändringar"
 
 #: hypha/apply/todo/options.py:41
 msgid "Project form waiting assignee"
-msgstr "Projektformulär väntar på tilldelad person"
+msgstr "Projektformuläret väntar på att tilldelas någon"
 
 #: hypha/apply/todo/options.py:42
 msgid "Project form waiting approval"
@@ -9240,7 +9240,7 @@ msgid ""
 "span><br>Project form is waiting for assignee"
 msgstr ""
 "<span class=\"text-xs\">{related.fund_name} #{related.application_id}</span>"
-"<br>Projektformuläret väntar på tilldelad person"
+"<br>Projektformuläret väntar på att tilldelas någon"
 
 #: hypha/apply/todo/options.py:149
 #, python-brace-format
@@ -9632,8 +9632,8 @@ msgid ""
 "Can review/approve the project form, access documents associated with "
 "contracting, and access invoices approved by Staff."
 msgstr ""
-"Kan granska och godkänna projektformuläret samt komma åt avtalsdokument och "
-"fakturor som personalen har godkänt."
+"Kan granska och godkänna projektformuläret, komma åt avtalsdokument samt "
+"komma åt fakturor som personalen har godkänt."
 
 #: hypha/apply/users/roles.py:92
 msgid ""
@@ -9804,8 +9804,8 @@ msgid ""
 "using Authy or another authenticator app."
 msgstr ""
 "Tvåfaktorsautentisering ger ett extra skydd genom att kontrollera att den "
-"som försöker komma åt ett konto är den personen utger sig för att vara. Vi "
-"rekommenderar Authy eller en annan autentiseringsapp."
+"som försöker komma åt ett konto är den person som hen utger sig för att "
+"vara. Vi rekommenderar Authy eller en annan autentiseringsapp."
 
 #: hypha/apply/users/templates/two_factor/core/setup.html:12
 #, python-format
@@ -9889,8 +9889,8 @@ msgid ""
 "To identify and verify your YubiKey, please insert a token in the field "
 "below. Your YubiKey will be linked to your account."
 msgstr ""
-"Ange en token nedan för att identifiera och verifiera din YubiKey. Din "
-"YubiKey kopplas till kontot."
+"Ange en kod från din YubiKey nedan för att identifiera och verifiera den. "
+"Din YubiKey kopplas till kontot."
 
 #: hypha/apply/users/templates/two_factor/core/setup_complete.html:6
 msgid "Congratulations, you've successfully enabled two-factor authentication."
@@ -10040,8 +10040,8 @@ msgid ""
 "Log out everywhere else you are logged in, for example on another computer "
 "or a lost device. You stay logged in here."
 msgstr ""
-"Logga ut överallt där du är inloggad, till exempel på en annan dator eller "
-"en enhet som du har tappat bort. Du förblir inloggad här."
+"Logga ut på alla andra ställen där du är inloggad, till exempel på en annan "
+"dator eller en enhet som du har tappat bort. Du förblir inloggad här."
 
 #: hypha/apply/users/templates/users/account.html:122
 msgid "Log out other sessions"
@@ -10112,7 +10112,7 @@ msgid ""
 "This link can be used only once and will log you in. It will remain active "
 "for %(timeout)s, so please activate your account as soon as possible."
 msgstr ""
-"Länken kan bara användas en gång och loggar in dig. Den är giltig i %"
+"Länken kan bara användas en gång och loggar dig in. Den är giltig i %"
 "(timeout)s, så aktivera kontot så snart som möjligt."
 
 #: hypha/apply/users/templates/users/activation/email.txt:10
@@ -10126,7 +10126,7 @@ msgid ""
 "logs you in — no password needed. You can set a password later from your "
 "account settings if you prefer."
 msgstr ""
-"Ange din e-postadress (%(username)s) så skickar vi en länk som loggar in dig "
+"Ange din e-postadress (%(username)s) så skickar vi en länk som loggar dig in "
 "utan lösenord. Du kan ange ett lösenord senare i kontoinställningarna om du "
 "vill."
 
@@ -10346,7 +10346,7 @@ msgstr "Kontakta oss på %(ORG_EMAIL)s om du har några frågor."
 msgid ""
 "This is to notify you that your account was successfully logged in to "
 "%(ORG_LONG_NAME)s."
-msgstr "Ditt konto har loggat in på %(ORG_LONG_NAME)s."
+msgstr "En inloggning på %(ORG_LONG_NAME)s med ditt konto lyckades."
 
 #: hypha/apply/users/templates/users/emails/login_notification.md:6
 #, python-format
@@ -10931,7 +10931,7 @@ msgstr "Profilen har uppdaterats."
 
 #: hypha/apply/users/views.py:213 hypha/apply/users/views.py:329
 msgid "Hijack feature is not enabled."
-msgstr "Funktionen för att byta användare är inte aktiverad."
+msgstr "Funktionen för att agera som en annan användare är inte aktiverad."
 
 #: hypha/apply/users/views.py:254
 msgid ""
@@ -11221,7 +11221,7 @@ msgid ""
 "with slug set to \"home\"."
 msgstr ""
 "Länk för webbplatsens logotyp, t.ex. ”{example_url}”. Om ingen anges används "
-"sidan med sökvägsnamnet ”home”."
+"sidan med URL-namnet ”home”."
 
 #: hypha/core/models/system_settings.py:66
 msgid "Front page navigation content"
@@ -11509,7 +11509,8 @@ msgid ""
 "You are currently working on behalf of <strong class=\"font-bold\">%(user)s</"
 "strong>"
 msgstr ""
-"Du arbetar för närvarande för <strong class=\"font-bold\">%(user)s</strong>"
+"Du agerar för närvarande på uppdrag av <strong class=\"font-bold\">%(user)s</"
+"strong>"
 
 #: hypha/templates/includes/hijack-bar.html:25
 msgid "Release"
