@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 17:23+0000\n"
-"PO-Revision-Date: 2027-01-02 18:53+0000\n"
+"PO-Revision-Date: 2027-01-02 19:26+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/hypha/hypha-core/"
 "sv/>\n"
@@ -6455,8 +6455,7 @@ msgstr "Projektformulärets status"
 
 #: hypha/apply/projects/forms/project.py:319
 msgid "A Project can only be sent for Approval when Drafted."
-msgstr ""
-"Ett projekt kan bara skickas för godkännande när ett utkast har skapats."
+msgstr "Ett projekt kan bara skickas för godkännande när det har status Utkast."
 
 #: hypha/apply/projects/forms/project.py:397
 #: hypha/apply/projects/forms/project.py:412
@@ -7043,8 +7042,8 @@ msgstr ""
 #: hypha/apply/projects/permissions.py:221
 msgid "Project form approvers can be assigned only in Internal approval state"
 msgstr ""
-"Godkännare av projektformuläret kan bara tilldelas i fasen för internt "
-"godkännande"
+"De som ska godkänna projektformuläret kan bara tilldelas när projektet är i "
+"läget för internt godkännande"
 
 #: hypha/apply/projects/permissions.py:186
 msgid "No user can assign approvers with paf_approvals"
@@ -7085,8 +7084,8 @@ msgstr ""
 msgid ""
 "Only Next approval group can approve project form (for sequential approvals)"
 msgstr ""
-"Endast nästa godkännandegrupp kan godkänna projektformuläret vid "
-"sekventiella godkännanden"
+"Vid sekventiellt godkännande kan bara användare i nästa godkännandegrupp "
+"godkänna projektformuläret"
 
 #: hypha/apply/projects/permissions.py:309
 msgid ""
