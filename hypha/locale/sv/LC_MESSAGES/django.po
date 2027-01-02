@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 17:23+0000\n"
-"PO-Revision-Date: 2027-01-02 18:47+0000\n"
+"PO-Revision-Date: 2027-01-02 18:53+0000\n"
 "Last-Translator: Daniel Nylander <yeagersthlm@gmail.com>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/hypha/hypha-core/"
 "sv/>\n"
@@ -3859,11 +3859,11 @@ msgstr "Ansökningar som granskarna ska ha åtkomst till"
 
 #: hypha/apply/funds/models/reviewer_role.py:73
 msgid "Submissions states for which reviewers should have access to"
-msgstr "Ansökningsstatusar som granskarna ska ha åtkomst till"
+msgstr "Status för de ansökningar som granskarna ska ha åtkomst till"
 
 #: hypha/apply/funds/models/reviewer_role.py:79
 msgid "Submissions outcomes for which reviewers should have access to"
-msgstr "Ansökningsutfall som granskarna ska ha åtkomst till"
+msgstr "Utfall för de ansökningar som granskarna ska ha åtkomst till"
 
 #: hypha/apply/funds/models/reviewer_role.py:82
 msgid "Submissions for which reviewer is assigned to"
@@ -11330,7 +11330,7 @@ msgstr ""
 
 #: hypha/settings/django.py:165 hypha/settings/local.py:108
 msgid "Your password must not have been detected in a major security breach."
-msgstr "Ditt lösenord får inte ha förekommit i någon större dataläcka."
+msgstr "Lösenordet får inte ha upptäckts i en större dataläcka."
 
 #: hypha/templates/400.html:8 hypha/templates/400.html:25
 msgid "Bad Request"
